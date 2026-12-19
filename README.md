@@ -11,7 +11,7 @@
 | :--- | :--- | :--- |
 | 1 | Muhammad Zulfahmi | 24343065 |
 | 2 | Nadia Rahma Putri | 24343067 |
-| 3 | Syariqithi Aulya | 24343069 |
+| 3 | Syanqithi Aulya | 24343069 |
 | 4 | Putri Namora | 24343019 |
 | 5 | Hasan Muhamad Yasin | 24343010 |
 
